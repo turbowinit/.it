@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <title>Pulizia Sistema | TurboWin</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;900&family=JetBrains+Mono:wght@300;500&display=swap" rel="stylesheet">
+    <style>
+        :root { --neon-blue: #00f2ff; --neon-pink: #ff007a; --bg: #050508; }
+        body { background: var(--bg); color: #fff; font-family: 'JetBrains Mono', monospace; margin: 0; padding: 40px; line-height: 1.6; }
+        .nav a { color: var(--neon-blue); text-decoration: none; font-family: 'Orbitron'; font-size: 0.9rem; }
+        h1 { font-family: 'Orbitron', sans-serif; color: var(--neon-blue); font-size: 2rem; margin-top: 30px; }
+        .consigli-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin: 30px 0; }
+        .tip { background: rgba(255,255,255,0.05); padding: 15px; border-left: 3px solid var(--neon-pink); }
+        .code-box { background: #000; padding: 25px; border: 1px solid var(--neon-blue); color: #00ff88; margin: 20px 0; word-break: break-all; }
+        .cta { border: 2px solid var(--neon-pink); padding: 30px; background: rgba(255, 0, 122, 0.05); text-align: center; }
+        .btn-mail { background: var(--neon-pink); color: #fff; padding: 15px 30px; text-decoration: none; display: inline-block; font-family: 'Orbitron'; font-weight: bold; margin-top: 10px; border-radius: 5px; }
+    </style>
+</head>
+<body>
+    <div class="nav"><a href="index.html">← TORNA ALLA HOME</a></div>
+    <h1>GUIDA ALLA PULIZIA (DEBLOATING)</h1>
+    <p>Segui questi 10 consigli per rendere il tuo Windows scattante e leggero:</p>
+    
+    <div class="consigli-grid">
+        <div class="tip"><strong>1. Rimuovi App Native:</strong> Disinstalla app come Meteo, Notizie e Giochi preinstallati.</div>
+        <div class="tip"><strong>2. Blocca Telemetria:</strong> Impedisci a Windows di inviare dati costanti ai server Microsoft.</div>
+        <div class="tip"><strong>3. Registro Pulito:</strong> Elimina le chiavi di registro residue di vecchi programmi.</div>
+        <div class="tip"><strong>4. Avvio Rapido:</strong> Disabilita i programmi che si aprono da soli all'accensione.</div>
+        <div class="tip"><strong>5. Addio Cortana:</strong> Disattiva l'assistente vocale per risparmiare CPU.</div>
+        <div class="tip"><strong>6. Windows Update:</strong> Configuralo per non disturbare durante il lavoro o il gioco.</div>
+        <div class="tip"><strong>7. Gestione OneDrive:</strong> Rimuovilo se preferisci salvare i file solo in locale.</div>
+        <div class="tip"><strong>8. Effetti Visivi:</strong> Disattiva le trasparenze se hai un PC datato.</div>
+        <div class="tip"><strong>9. File Temporanei:</strong> Svuota regolarmente la cache per recuperare giga di spazio.</div>
+        <div class="tip"><strong>10. RAM Ottimizzata:</strong> Configura il file di paging per evitare crash.</div>
+    </div>
+
+    <h2>STRUMENTO AUTOMATICO</h2>
+    <p>Apri PowerShell come Amministratore e incolla questo comando:</p>
+    <div class="code-box">iwr -useb https://christitus.com/win | iex</div>
+
+    <div class="cta">
+        <h3>VUOI UN LAVORO PROFESSIONALE?</h3>
+        <p>Eseguo personalmente tutte queste operazioni via remoto per garantirti il massimo risultato senza rischi.</p>
+        <a href="mailto:da.thelegends@gmail.com?subject=Richiesta Ottimizzazione PC" class="btn-mail">PRENOTA ORA (25€)</a>
+    </div>
+</body>
+</html>
